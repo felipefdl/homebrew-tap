@@ -1,6 +1,6 @@
 cask "working" do
-  version "0.19.1"
-  sha256 "9595944f307d5e866aa0d22cae219761e70fe24d647a24438a027049605af240"
+  version "0.20.0"
+  sha256 "c3f5d6368758c62037054617dff44e10ecb8427c5c1be8eeeae6aa4cfa83cae9"
 
   url "https://github.com/felipefdl/working/releases/download/v#{version}/Working_#{version}_universal.dmg"
   name "Working"
