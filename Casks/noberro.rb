@@ -1,6 +1,6 @@
 cask "noberro" do
-  version "0.5.0"
-  sha256 "cfd540df2492b2f9a004de081f6ec0e5297d15c45188a260ca4d8d472d4cf3ae"
+  version "0.6.0"
+  sha256 "3e8830d5087e710135df07e3b8391a1763bcee819755e2b685184384082404d9"
 
   url "https://github.com/felipefdl/noberro/releases/download/v#{version}/Noberro_#{version}_aarch64.dmg"
   name "Noberro"
