@@ -1,13 +1,14 @@
 cask "working" do
-  version "0.30.0"
-  sha256 "ed3a89d76cdd896130ed04ca5ec0676bdb73dcb3c9cc6210774299a776dc435d"
+  version "0.31.1"
+  sha256 "9b8ca8cf000dfe6b19f4105c64b7ca017e92ecd6db0e28114079725dbfcca668"
 
-  url "https://github.com/felipefdl/working/releases/download/v#{version}/Working_#{version}_universal.dmg"
+  url "https://github.com/felipefdl/working/releases/download/v#{version}/Working_#{version}_arm64.dmg"
   name "Working"
   desc "Google Chat client"
   homepage "https://github.com/felipefdl/working"
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Working.app"
